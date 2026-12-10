@@ -66,16 +66,16 @@ Student_Performance_Prediction/
 
 1. Clone this repository.
 2. Install the required packages:
-
+```
 
 pip install -r requirements.txt
 
-
+```
 3. Run the application:
-
+```
 
 streamlit run app.py
-
+```
 
 ## Future Improvements
 
